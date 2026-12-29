@@ -1,0 +1,12 @@
+{
+  "agy-progress-tracker": {
+    "enabled": true,
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./hooks/progress-reminder.mjs",
+        "timeout": 5
+      }
+    ]
+  }
+}

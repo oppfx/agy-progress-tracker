@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "agy-progress-tracker",
+  "displayName": "AGY Progress Tracker",
+  "version": "1.0.0",
+  "description": "Structured step-by-step progress reporting rule with a transcript-aware PreInvocation anti-drift hook for Antigravity and T3 Code.",
+  "author": "oppfx",
+  "homepage": "https://github.com/oppfx/agy-progress-tracker",
+  "repository": "https://github.com/oppfx/agy-progress-tracker"
+}
